@@ -21,9 +21,9 @@ class AccountMove(models.Model):
         res = []
         for inv in self:
             if inv.ref and inv.name != "/":
-                res.append((inv.id, "{} {}".format(inv.name, inv.ref)))
+                res.append((inv.id, f"{inv.name} {inv.ref}"))
             elif inv.ref and inv.name == "/":
-                res.append((inv.id, "{}".format(inv.ref)))
+                res.append((inv.id, f"{inv.ref}"))
             else:
-                return super(AccountMove, self).name_get()
+                return super().name_get()
         return res

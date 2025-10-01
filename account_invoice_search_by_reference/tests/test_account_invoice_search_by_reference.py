@@ -6,7 +6,7 @@ from odoo.tests.common import TransactionCase
 
 class TestAccountInvoiceSearchByReference(TransactionCase):
     def setUp(self):
-        super(TestAccountInvoiceSearchByReference, self).setUp()
+        super().setUp()
         self.par_model = self.env["res.partner"]
         self.acc_model = self.env["account.account"]
         self.inv_model = self.env["account.move"]
