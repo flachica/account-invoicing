@@ -27,10 +27,10 @@ class AccountMove(models.Model):
                         """state and modify its content, then re-confirm it."""
                     )
                 )
-        return super(AccountMove, self).unlink()
+        return super().unlink()
 
     def action_post(self):
         for move in self:
             if move.move_name:
                 move.write({"name": move.move_name})
-        return super(AccountMove, self).action_post()
+        return super().action_post()
